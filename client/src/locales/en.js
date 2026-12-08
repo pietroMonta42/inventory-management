@@ -5,6 +5,7 @@ export default {
     inventory: 'Inventory',
     orders: 'Orders',
     finance: 'Finance',
+    restocking: 'Restocking',
     demandForecast: 'Demand Forecast',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
@@ -111,6 +112,17 @@ export default {
     avgOrderValue: 'Avg Order Value',
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      loadFailed: 'Failed to load submitted orders',
+      orderNumber: 'Order Number',
+      items: 'Items',
+      totalCost: 'Total Cost',
+      submittedDate: 'Submitted',
+      leadTime: 'Lead Time (days)',
+      expectedDelivery: 'Expected Delivery'
+    },
     quantity: 'Qty',
     table: {
       orderNumber: 'Order Number',
@@ -127,6 +139,24 @@ export default {
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restock order for items with increasing demand within a budget',
+    budget: 'Budget',
+    budgetHint: 'Maximum: {max} (full demand gap for all increasing items)',
+    recommendations: 'Recommended Purchases',
+    noRecommendations: 'No items fit within the current budget. Increase the budget to see recommendations.',
+    noIncreasing: 'No items with increasing demand.',
+    table: { sku: 'SKU', name: 'Item', quantity: 'Quantity', unitCost: 'Unit Cost', lineCost: 'Line Cost', leadTime: 'Lead Time (days)' },
+    summary: { spent: 'Total Spent', remaining: 'Remaining Budget', longestLeadTime: 'Longest Lead Time', days: '{count} days' },
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    success: 'Order {orderNumber} placed. Expected delivery: {date}.',
+    failed: 'Failed to place order',
+    loadFailed: 'Failed to load demand data'
   },
 
   // Finance/Spending
